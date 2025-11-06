@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Java script ass</title>
+</head>
+<body>
+    <script>
+        let arr = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+        let newarr = arr.map((x) => x * 2);
+        console.log(newarr);
+        // Question: 1
+         let StudentScore =[ 45,67,89,34,90,76, 54 ];
+        let NewStudentScore = StudentScore.filter((x) => x >= 60);
+        console.log(NewStudentScore);
+        let sum = NewStudentScore.reduce((accumulator, currentValue) => accumulator + currentValue, 0);
+        console.log(sum);
+        let found = StudentScore.find((x) => x > 80);
+        console.log(found);
+        let sortedScores = StudentScore.sort((a, b) => a - b);
+        console.log(sortedScores);
+        // Question: 2 3
+        let fruits = ["apple", "banana", "Mango", "orange", "Pear"];
+        let result = fruits.slice(0, 3);
+        console.log(result);
+        fruits.splice(2, 1, "grape");
+        console.log(fruits);
+        let fruitssmth = fruits.forEach((fruitssmth) => console.log(fruitssmth.toUpperCase()));
+        // Question: 4 5 6
+        let names =["john", "jane", "mark", "mary"];
+       let name2 = names.includes("mark");
+       console.log(name2)
+    //    Number 10
+    let color =["red", "blue"]
+    let colors =["green", "yellow"]
+    let color2 =color.concat(colors)
+    console.log(color2)
+    // CONDITIONS
+    const number = 0;
+    if (number > 0){
+        console.log("This number is positive");
+    }else if (number < 0){
+        console.log("This number is negative");
+    }else{
+        console.log("This number is zero")
+    }
+    // Number 2
+    let age =90;
+    if (age <= 18){
+        console.log("You are a minor");
+    }else if(age >=18 && age <=65){
+        console.log("You are an adult");
+    }else {console.log("You are a senior citizen");
+    }
+    // Number 3
+    let num = 3;
+    if  (num  % 2 ==0){
+        console.log("This number is even");
+    }else if (num  % 2 !==0 ){
+        console.log("This number is odd");
+    }else {
+        console.log("this is a prime number")
+    }
+
+    // Number 4
+     let StudentGrade = 48;
+        if (StudentGrade >= 90){
+            console.log("A")
+        }else if(StudentGrade>= 80){
+            console.log("B")
+        }else if(StudentGrade>=70){
+            console.log("C")
+        }else if(StudentGrade>=60){
+            console.log("D")
+        }else if(StudentGrade<=59){
+            console.log("F")
+        }
+        // NUMBER 5
+        let dayNumber = "1";
+        function getDayOfWeek(dayNumber) {
+  switch (dayNumber) {
+    case 1:
+      console.log("Monday");
+      break;
+    case 2:
+      console.log("Tuesday");
+      break;
+    case 3:
+      console.log("Wednesday");
+      break;
+    case 4:
+      console.log("Thursday");
+      break;
+    case 5:
+      console.log("Friday");
+      break;
+    case 6:
+      console.log("Saturday");
+      break;
+    case 7:
+      console.log("Sunday");
+      break;
+    default:
+      console.log("Invalid day number! Please enter a number between 1 and 7.");
+  }
+}
+// Number 6
+let FruitName = "Apple";
+switch (FruitName) {
+    case "Apple":
+    console.log("Apple is red");
+    break;
+    case "Banana":
+    console.log("Banana is yellow");
+    break;
+    case "Orange":
+    console.log("Orange is Orange");
+    break;
+    default:
+        console.log("Unknown fruit is not listed");
+}
+// Number 7
+let number9 = 8;
+if (number9 > 10) {
+    console.log("Big ahh number");
+} else{
+    console.log("Small number");
+}
+//NUMBER 8
+let year =2007;
+if (year % 4 === 0 && (year % 100 !== 0 || year % 400 === 0)) {
+    console.log("This is a leap year");
+}else {
+    console.log("THis is not a leap year")
+}
+//NUMBER 9
+let balance = "Amount";
+if (balance >= "Amount"){
+    console.log("Withdrawal succesful")
+}else{
+    console.log("Insufficient funds!!")
+}
+//Number 10
+        let light = "Green";
+        switch (light) {
+            case "Red":
+                console.log("Stop!");
+                break;
+                case "Green":
+                    console.log("GO!");
+                    break;
+                    case "yellow":
+                        console.log("Get Ready!");
+                        break;
+                    default:
+                    console.log("Invalid Color!");
+        }
+    </script>
+</body>
+</html>
